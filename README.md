@@ -13,6 +13,7 @@ Public GitHub Pages website, support contact, game artwork, and privacy policies
 | ![Merge Orbit icon](assets/merge-orbit-icon.svg) **Merge Orbit** | Android · Offline | [Privacy Policy](https://dmlapteacru.github.io/almost-clever-pages/merge-orbit/privacy-policy.html) |
 | ![Puff Up icon](assets/puff-up-icon.png) **Puff Up!** | Android · Play Games leaderboards/Saved Games · optional rewarded ads | [Privacy Policy](https://dmlapteacru.github.io/almost-clever-pages/puff-up/privacy-policy.html) |
 | ![Lucky Ticket icon](assets/lucky-ticket-icon.png) **Lucky Ticket** | Android · Play Games Saved Games · Google Play Billing | [Privacy Policy](https://dmlapteacru.github.io/almost-clever-pages/lucky-ticket/privacy-policy.html) |
+| ![Squeeze Pop icon](assets/squeeze-pop-icon.png) **Squeeze Pop** | Android · Unity Gaming Services (player ID, Cloud Save, Remote Config, content delivery, leaderboards, analytics) · Unity LevelPlay ads · Google Play Billing · optional Play Games sign-in | [Privacy Policy](https://dmlapteacru.github.io/almost-clever-pages/squeeze-pop/privacy-policy.html) |
 
 Merge Orbit is designed as an offline game. Puff Up! keeps its core gameplay offline-capable while using Google Play Games Services for optional sign-in, leaderboards and Saved Games cloud synchronization, plus Google Mobile Ads/UMP for an optional post-run rewarded advertisement. Puff Up! has no developer-operated backend, no real-money billing SDK and no developer-operated third-party product analytics service. Lucky Ticket uses Google Play Games Services for player sign-in and Saved Games cloud synchronization and Google Play Billing for optional in-app purchases; its current version has no advertising SDK and no developer-operated third-party analytics service.
 
@@ -23,9 +24,11 @@ index.html                          Main public landing page
 assets/                             Shared branding and game-card artwork
 assets/puff-up-icon.png             Puff Up! production app artwork
 assets/lucky-ticket-icon.png        Lucky Ticket production app artwork
+assets/squeeze-pop-icon.png         Squeeze Pop app artwork
 merge-orbit/privacy-policy.html     Merge Orbit privacy policy
 puff-up/privacy-policy.html         Puff Up! privacy policy
 lucky-ticket/privacy-policy.html    Lucky Ticket privacy policy
+squeeze-pop/privacy-policy.html     Squeeze Pop privacy policy
 ```
 
 ## Privacy-policy maintenance
